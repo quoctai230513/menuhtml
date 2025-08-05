@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html lang="vi">
+<!-- PWA Support -->
+<link rel="manifest" href="/menuhtml/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="MENU">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>App Panel iOS 2.0</title>
   <style>
-    body { font-family: Arial; background: #f9f9ff; padding: 20px; }
+    <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/menuhtml/service-worker.js');
+  }
+</script>
+body { font-family: Arial; background: #f9f9ff; padding: 20px; }
     .box { background: #fff; border-radius: 12px; padding: 10px; margin-bottom: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
     button { width: 100%; padding: 10px; border-radius: 8px; margin: 5px 0; font-weight: bold; border: none; color: white; }
     .blue { background: #007bff; }
